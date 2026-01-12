@@ -1,3 +1,6 @@
+jorge barreiros 25853
+joao fialho 25859
+
 # Projeto DevOps — Backend em Node.js com Docker e Kubernetes
 
 Este projeto implementa um serviço backend simples em **Node.js/Express**, empacotado com **Docker** e orquestrado em **Kubernetes (Minikube)**.  
